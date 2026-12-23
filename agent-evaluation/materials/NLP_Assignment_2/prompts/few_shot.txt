@@ -1,0 +1,20 @@
+Please answer the following multiple-choice exam question.
+
+For single-choice questions, select one correct option.
+For multiple-choice questions, select all correct options.
+
+Here are some example questions with their correct answers:
+
+{examples}
+
+Now answer the actual evaluation question below. Do not repeat an example.
+
+Question type: {question_type}
+
+Question:
+{question}
+
+Options:
+{options}
+
+Answer:

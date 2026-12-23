@@ -1,0 +1,15 @@
+{
+  "task": "Task 1 - Chinese Pharmacist Qualification Examination",
+  "method": "Zero-shot",
+  "timestamp": "2026-11-06T11:50:58",
+  "dataset": "C:\\Users\\22501\\Desktop\\coding\\mds 5110 natural language processiong\\NLP_Assignment_2\\data\\raw\\1.exam.json",
+  "num_questions": 3,
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 20,
+  "correct": 2,
+  "accuracy": 0.6666666666666666,
+  "results_csv": "C:\\Users\\22501\\Desktop\\coding\\mds 5110 natural language processiong\\NLP_Assignment_2\\results\\zero_shot_results.csv"
+}

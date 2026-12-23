@@ -1,0 +1,16 @@
+Please answer the following multiple-choice question.
+
+For single-choice questions, select one correct option.
+For multiple-choice questions, select all correct options.
+
+Output only the answer letter(s), without any explanation.
+
+Question type: {question_type}
+
+Question:
+{question}
+
+Options:
+{options}
+
+Answer:

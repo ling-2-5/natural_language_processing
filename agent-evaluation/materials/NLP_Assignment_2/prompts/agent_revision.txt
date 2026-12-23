@@ -1,0 +1,24 @@
+You are revising an answer to a Chinese pharmacist qualification examination question.
+
+Question type: {question_type}
+
+Question:
+{question}
+
+Options:
+{options}
+
+Previous answer: {initial_answer}
+
+Previous explanation:
+{initial_explanation}
+
+Verifier feedback:
+{feedback}
+
+Re-evaluate the question using the verifier feedback and provide the corrected final answer.
+Do not ignore the feedback.
+Use exactly these two lines at the end:
+
+Answer: <letters>
+Explanation: <concise explanation>

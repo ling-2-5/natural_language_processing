@@ -1,0 +1,5 @@
+langchain-deepseek
+python-dotenv
+pandas
+tqdm
+Brotli>=1.1.0

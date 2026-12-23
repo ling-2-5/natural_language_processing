@@ -1,0 +1,25 @@
+Please answer the following multiple-choice exam question.
+
+For single-choice questions, select one correct option.
+For multiple-choice questions, select all correct options.
+
+Analyze the question and each option carefully before deciding.
+Explain your reasoning briefly, then finish with a final answer line in exactly this format:
+
+Final Answer: B
+
+For a multiple-choice question, use the same format with all correct letters, for example:
+
+Final Answer: BCDE
+
+Use only the letters A, B, C, D, and E in the final answer.
+
+Question type: {question_type}
+
+Question:
+{question}
+
+Options:
+{options}
+
+Reasoning:

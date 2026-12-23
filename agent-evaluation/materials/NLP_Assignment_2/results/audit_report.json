@@ -1,0 +1,91 @@
+{
+  "timestamp": "2026-11-06T13:59:17",
+  "results_dir": "results",
+  "excluded_question_ids": [
+    21,
+    26,
+    66
+  ],
+  "exclusion_reason": "no non-empty options in the original dataset",
+  "methods": {
+    "zero_shot": {
+      "method": "zero_shot",
+      "total_questions": 95,
+      "original_correct": 78,
+      "original_accuracy": 0.8210526315789474,
+      "audited_correct": 78,
+      "audited_accuracy": 0.8210526315789474,
+      "original_valid92_correct": 78,
+      "original_valid92_accuracy": 0.8478260869565217,
+      "audited_valid92_correct": 78,
+      "audited_valid92_accuracy": 0.8478260869565217,
+      "valid_question_count": 92,
+      "predictions_changed": 0,
+      "changed_question_ids": [],
+      "remaining_empty_count": 0,
+      "remaining_empty_question_ids": [],
+      "excluded_question_ids": [
+        21,
+        26,
+        66
+      ],
+      "exclusion_reason": "no non-empty options in the original dataset"
+    },
+    "few_shot": {
+      "method": "few_shot",
+      "total_questions": 95,
+      "original_correct": 76,
+      "original_accuracy": 0.8,
+      "audited_correct": 79,
+      "audited_accuracy": 0.8315789473684211,
+      "original_valid92_correct": 76,
+      "original_valid92_accuracy": 0.8260869565217391,
+      "audited_valid92_correct": 79,
+      "audited_valid92_accuracy": 0.8586956521739131,
+      "valid_question_count": 92,
+      "predictions_changed": 4,
+      "changed_question_ids": [
+        28,
+        40,
+        64,
+        80
+      ],
+      "remaining_empty_count": 2,
+      "remaining_empty_question_ids": [
+        21,
+        66
+      ],
+      "excluded_question_ids": [
+        21,
+        26,
+        66
+      ],
+      "exclusion_reason": "no non-empty options in the original dataset"
+    },
+    "cot": {
+      "method": "cot",
+      "total_questions": 95,
+      "original_correct": 81,
+      "original_accuracy": 0.8526315789473684,
+      "audited_correct": 81,
+      "audited_accuracy": 0.8526315789473684,
+      "original_valid92_correct": 81,
+      "original_valid92_accuracy": 0.8804347826086957,
+      "audited_valid92_correct": 81,
+      "audited_valid92_accuracy": 0.8804347826086957,
+      "valid_question_count": 92,
+      "predictions_changed": 0,
+      "changed_question_ids": [],
+      "remaining_empty_count": 1,
+      "remaining_empty_question_ids": [
+        21
+      ],
+      "excluded_question_ids": [
+        21,
+        26,
+        66
+      ],
+      "exclusion_reason": "no non-empty options in the original dataset"
+    }
+  }
+}

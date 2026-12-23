@@ -1,0 +1,156 @@
+{
+  "audit_type": "offline_post_experiment_audit",
+  "source_files": {
+    "agent_results": "results\\agent_results.csv",
+    "agent_metadata": "results\\agent_metadata.json",
+    "dataset": "data\\raw\\1.exam.json"
+  },
+  "question_counts": {
+    "total": 95,
+    "valid_92": 92,
+    "invalid_ids": [
+      21,
+      26,
+      66
+    ]
+  },
+  "initial_solver_accuracy": {
+    "correct_95": 82,
+    "accuracy_95": 0.8631578947368421,
+    "correct_92": 82,
+    "accuracy_92": 0.8913043478260869
+  },
+  "final_agent_accuracy": {
+    "correct_95": 78,
+    "accuracy_95": 0.8210526315789474,
+    "correct_92": 78,
+    "accuracy_92": 0.8478260869565217
+  },
+  "initial_vs_final": {
+    "correct_delta_95": -4,
+    "accuracy_delta_points_95": -4.2105263157894735,
+    "correct_delta_92": -4,
+    "accuracy_delta_points_92": -4.3478260869565215
+  },
+  "accept_claim_verification": {
+    "previous_claim": "The verifier accepted 88 answers and was correct for those.",
+    "accept_count_92": 88,
+    "accept_correct": 78,
+    "accept_incorrect": 10,
+    "claim_accurate": false,
+    "correction": "88 answers were accepted, but only 78 of them were correct; 10 accepted answers were incorrect."
+  },
+  "cross_tabulation_92": {
+    "ACCEPT_correct_final": 78,
+    "ACCEPT_incorrect_final": 10,
+    "REVISE_initially_correct_finally_incorrect": 4,
+    "REVISE_initially_incorrect_finally_correct": 0,
+    "REVISE_initially_incorrect_finally_incorrect": 0,
+    "REVISE_initially_correct_finally_correct": 0,
+    "OTHER": 0
+  },
+  "cross_tabulation_total": 92,
+  "revision_cases": [
+    {
+      "question_id": 12,
+      "ground_truth": "D",
+      "initial_answer": "D",
+      "initial_solver_explanation": "药品内标签因包装尺寸原因至少应标注药品通用名称、产品批号，有效期等可根据情况在说明书中体现，D项说法不准确。",
+      "verifier_raw_response": "Decision: REVISE\nFeedback: The initial answer D is actually correct in substance: under Chinese drug labeling rules, the inner label must at minimum include the drug’s general name, product batch number, and expiration date. The explanation given is inaccurate because it suggests expiration date may be omitted from the inner label. The likely incorrect option is A: for the same drug by the same marketing authorization holder managed separately as prescription and non-prescription drugs, the packaging colors are not required to be “must be clearly different”; the requirement concerns distinguishable labeling/instructions, not a mandatory color difference.",
+      "parsed_verifier_feedback": "The initial answer D is actually correct in substance: under Chinese drug labeling rules, the inner label must at minimum include the drug’s general name, product batch number, and expiration date. The explanation given is inaccurate because it suggests expiration date may be omitted from the inner label. The likely incorrect option is A: for the same drug by the same marketing authorization holder managed separately as prescription and non-prescription drugs, the packaging colors are not required to be “must be clearly different”; the requirement concerns distinguishable labeling/instructions, not a mandatory color difference.",
+      "revision_prompt": "You are revising an answer to a Chinese pharmacist qualification examination question.\n\nQuestion type: 最佳选择题\n\nQuestion:\n22. 关于药品标签、说明书管理的说法，错误的是（）。\n\nOptions:\nA. 同⼀药品上市许可持有⼈⽣产的同⼀药品，分别按处⽅药与⾮处⽅药管理的，⼆者包装颜⾊必须明显区别\nB. 由于包装尺⼨或者技术设备等原因，标签中的有效期⽆法标注“有效期⾄某年某⽉”的，可以标注有效期实际期限\nC. 对贮藏有特殊要求的药品，应当在标签的醒⽬位置注明\nD. 药品内标签⾄少应当标注药品通⽤名称、产品批号和有效期\n\nPrevious answer: D\n\nPrevious explanation:\n药品内标签因包装尺寸原因至少应标注药品通用名称、产品批号，有效期等可根据情况在说明书中体现，D项说法不准确。\n\nVerifier feedback:\nThe initial answer D is actually correct in substance: under Chinese drug labeling rules, the inner label must at minimum include the drug’s general name, product batch number, and expiration date. The explanation given is inaccurate because it suggests expiration date may be omitted from the inner label. The likely incorrect option is A: for the same drug by the same marketing authorization holder managed separately as prescription and non-prescription drugs, the packaging colors are not required to be “must be clearly different”; the requirement concerns distinguishable labeling/instructions, not a mandatory color difference.\n\nRe-evaluate the question using the verifier feedback and provide the corrected final answer.\nDo not ignore the feedback.\nUse exactly these two lines at the end:\n\nAnswer: <letters>\nExplanation: <concise explanation>\n",
+      "final_revised_answer": "A",
+      "final_solver_response": "Let’s re-evaluate each option based on the verifier feedback and Chinese drug labeling regulations.\n\n- **A**: The statement says the two packagings “must be clearly different in color.” Regulations require that prescription and non-prescription versions of the same drug by the same holder be distinguishable, but do not mandate a specific color difference. So this statement is too absolute and likely the incorrect one.\n- **B**: If the label cannot state “valid until year/month” due to size or technical reasons, it may state the actual validity period — this is allowed.\n- **C**: Drugs with special storage requirements must be noted in a prominent position on the label — correct.\n- **D**: The inner label must at least include the general name, product batch number, and expiration date — correct.\n\nThus the incorrect statement is **A**.\n\nAnswer: A\nExplanation: 同一持有人生产的同一药品分别按处方药与非处方药管理时，要求标签等可区分，但并未强制“包装颜色必须明显区别”，故A说法错误；B、C、D均符合药品标签、说明书管理规定。",
+      "initial_correct": true,
+      "final_correct": false,
+      "outcome": "worsened",
+      "official_analysis": "药品内标签⾄少应当标注药品通⽤名称、规格、产品批号、有效期等内容。",
+      "verifier_criticism_factually_justified": "partially",
+      "note": "The verifier was partly right that the initial explanation was imperfect, but the official analysis confirms D is the incorrect statement because the inner label must include the specification as well. The verifier's claim that A is the better answer is not supported by the official answer/analysis."
+    },
+    {
+      "question_id": 18,
+      "ground_truth": "ACE",
+      "initial_answer": "ACE",
+      "initial_solver_explanation": "舒林酸经还原、阿苯达唑经S-氧化生成活性代谢物；羟基保泰松仍有活性；丙米嗪N-脱甲基物仍有活性，苯妥英羟基化物无活性。",
+      "verifier_raw_response": "Decision: REVISE\nFeedback: 初始答案ACE与解析存在矛盾：解析称“丙米嗪N-脱甲基物仍有活性”，却未选B；而B表述为“失去活性”，按解析应判错，故不选B可成立，但需明确。关键问题在D/E：苯妥英钠芳环羟基化代谢物通常仍具活性（如羟基苯妥英），说其“无活性”不准确；保泰松羟基化物仍有活性。因此D可能也正确，初始答案漏选D。建议核对教材观点，若按“羟基化代谢物仍有活性”判断，正确答案应为ACDE，而非ACE。",
+      "parsed_verifier_feedback": "初始答案ACE与解析存在矛盾：解析称“丙米嗪N-脱甲基物仍有活性”，却未选B；而B表述为“失去活性”，按解析应判错，故不选B可成立，但需明确。关键问题在D/E：苯妥英钠芳环羟基化代谢物通常仍具活性（如羟基苯妥英），说其“无活性”不准确；保泰松羟基化物仍有活性。因此D可能也正确，初始答案漏选D。建议核对教材观点，若按“羟基化代谢物仍有活性”判断，正确答案应为ACDE，而非ACE。",
+      "revision_prompt": "You are revising an answer to a Chinese pharmacist qualification examination question.\n\nQuestion type: 多项选择题\n\nQuestion:\n117. 药物代谢是机体对药物的处置过程，下列关于药物代谢的说法，正确的有（）。\n\nOptions:\nA. ⾮甾体抗炎药舒林酸结构中的甲基亚砜，经还原后的代谢物才具有活性\nB. 抗抑郁药丙⽶嗪结构中的⼆甲胺⽚段，经N-脱甲基后的代谢物失去活性\nC. 驱⾍药阿苯达唑结构中的丙硫醚，经S-氧化后的代谢物才具有活性\nD. 抗癫痫药苯妥英钠结构中的⼀个芳环，发⽣氧化代谢后产⽣羟基化的代谢物仍具有活性\nE. 解热镇痛药保泰松结构中的⼀个芳环，发⽣氧化代谢后产⽣羟基化的保泰松仍具有活性\n\nPrevious answer: ACE\n\nPrevious explanation:\n舒林酸经还原、阿苯达唑经S-氧化生成活性代谢物；羟基保泰松仍有活性；丙米嗪N-脱甲基物仍有活性，苯妥英羟基化物无活性。\n\nVerifier feedback:\n初始答案ACE与解析存在矛盾：解析称“丙米嗪N-脱甲基物仍有活性”，却未选B；而B表述为“失去活性”，按解析应判错，故不选B可成立，但需明确。关键问题在D/E：苯妥英钠芳环羟基化代谢物通常仍具活性（如羟基苯妥英），说其“无活性”不准确；保泰松羟基化物仍有活性。因此D可能也正确，初始答案漏选D。建议核对教材观点，若按“羟基化代谢物仍有活性”判断，正确答案应为ACDE，而非ACE。\n\nRe-evaluate the question using the verifier feedback and provide the corrected final answer.\nDo not ignore the feedback.\nUse exactly these two lines at the end:\n\nAnswer: <letters>\nExplanation: <concise explanation>\n",
+      "final_revised_answer": "ACDE",
+      "final_solver_response": "Answer: ACDE\nExplanation: 舒林酸需经还原生成活性代谢物；阿苯达唑经S-氧化生成活性代谢物；丙米嗪N-脱甲基代谢物仍具活性，故B错误；苯妥英钠芳环羟基化代谢物仍具活性；羟基保泰松仍具活性。因此正确项为A、C、D、E。",
+      "initial_correct": true,
+      "final_correct": false,
+      "outcome": "worsened",
+      "official_analysis": "舒林酸属前体药物，它在体外⽆效，在体内经肝代谢，甲基亚砜基被还原为甲硫基化合物⽽显⽰⽣物活性。舒林酸⾃肾脏排泄较慢，半衰期长，故起效慢，作⽤持久。阿苯达唑⼜服吸收差，但可迅速经肝脏S-氧化⽣成亚砜和砜类活性代谢物，代谢物为砜及⽔解脱羧后的2-氨基取代的砜及亚砜。保泰松在体内的代谢物羟布宗（羟基保泰松）也具有消炎抗风湿作⽤，且毒性较低，副作⽤较⼩。",
+      "verifier_criticism_factually_justified": "no",
+      "note": "The official answer is ACE, and the official analysis supports A, C, and E. The verifier's claim that D should be added is not supported by the official answer/analysis."
+    },
+    {
+      "question_id": 20,
+      "ground_truth": "A",
+      "initial_answer": "A",
+      "initial_solver_explanation": "体温计、皮肤缝合钉、无菌医用手套均属于第二类医疗器械，需加以控制管理。",
+      "verifier_raw_response": "Decision: REVISE\nFeedback: The initial answer A is incorrect. According to China’s medical device classification rules, 体温计 and 无菌医用手套 are Class II, but 皮肤缝合钉 is generally Class III, so A is not wholly Class II. Option C includes 针灸针、听诊器、医用防护服, which are commonly classified as Class II medical devices, making C the better single-choice answer. The explanation also overgeneralizes without addressing the classification of each item.",
+      "parsed_verifier_feedback": "The initial answer A is incorrect. According to China’s medical device classification rules, 体温计 and 无菌医用手套 are Class II, but 皮肤缝合钉 is generally Class III, so A is not wholly Class II. Option C includes 针灸针、听诊器、医用防护服, which are commonly classified as Class II medical devices, making C the better single-choice answer. The explanation also overgeneralizes without addressing the classification of each item.",
+      "revision_prompt": "You are revising an answer to a Chinese pharmacist qualification examination question.\n\nQuestion type: 最佳选择题\n\nQuestion:\n37. 根据医疗器械分类管理规定，下列属于⼆类医疗器械的是（）。\n\nOptions:\nA. 体温计、⽪肤缝合钉、⽆菌医⽤⼿套\nB. 超声三维系统软件、⾎压计、核磁共振成像设备\nC. 针灸针、听诊器、医⽤防护服\nD. 集液袋、⼿术⼑、睡眠监护系统软件\n\nPrevious answer: A\n\nPrevious explanation:\n体温计、皮肤缝合钉、无菌医用手套均属于第二类医疗器械，需加以控制管理。\n\nVerifier feedback:\nThe initial answer A is incorrect. According to China’s medical device classification rules, 体温计 and 无菌医用手套 are Class II, but 皮肤缝合钉 is generally Class III, so A is not wholly Class II. Option C includes 针灸针、听诊器、医用防护服, which are commonly classified as Class II medical devices, making C the better single-choice answer. The explanation also overgeneralizes without addressing the classification of each item.\n\nRe-evaluate the question using the verifier feedback and provide the corrected final answer.\nDo not ignore the feedback.\nUse exactly these two lines at the end:\n\nAnswer: <letters>\nExplanation: <concise explanation>\n",
+      "final_revised_answer": "C",
+      "final_solver_response": "Let’s check each option against China’s medical device classification:\n\n- **A**: 体温计 (Class II), 皮肤缝合钉 (usually Class III), 无菌医用手套 (Class II) → not all Class II.\n- **B**: 超声三维系统软件 (Class III), 血压计 (Class II), 核磁共振成像设备 (Class III) → not all Class II.\n- **C**: 针灸针 (Class II), 听诊器 (Class II), 医用防护服 (Class II) → all Class II.\n- **D**: 集液袋 (Class I or II depending on type), 手术刀 (Class II or III depending on type), 睡眠监护系统软件 (Class II) → mixed/uncertain.\n\nThus, the best answer is **C**.\n\nAnswer: C\nExplanation: 针灸针、听诊器、医用防护服均属于第二类医疗器械；A中皮肤缝合钉通常为第三类，B、D均含第三类或分类不符项。",
+      "initial_correct": true,
+      "final_correct": false,
+      "outcome": "worsened",
+      "official_analysis": "第⼆类医疗器械有⾎压计、体温计、⼼电图机、脑电图机、⼿术显微镜、（中医⽤）针灸针、助听器、⽪肤缝合钉、避孕套、避孕帽、⽆菌医⽤⼿套、睡眠监护系统软件、超声三维系统软件、脉象仪软件等。",
+      "verifier_criticism_factually_justified": "no",
+      "note": "The official analysis explicitly lists 皮肤缝合钉 as a Class II medical device, so the verifier's claim that it is Class III and that C is better is contradicted by the official analysis."
+    },
+    {
+      "question_id": 98,
+      "ground_truth": "B",
+      "initial_answer": "B",
+      "initial_solver_explanation": "国家卫生健康委员会承担国家基本药物制度相关职责，负责提出国家基本药物价格政策建议。",
+      "verifier_raw_response": "Decision: REVISE\nFeedback: 国家卫生健康委员会的主要职责包括组织制定国家药物政策和国家基本药物制度，但“提出国家基本药物价格政策建议”并非其职责；该项职责属于国家医疗保障局。因此初始答案B不正确，应选A。",
+      "parsed_verifier_feedback": "国家卫生健康委员会的主要职责包括组织制定国家药物政策和国家基本药物制度，但“提出国家基本药物价格政策建议”并非其职责；该项职责属于国家医疗保障局。因此初始答案B不正确，应选A。",
+      "revision_prompt": "You are revising an answer to a Chinese pharmacist qualification examination question.\n\nQuestion type: 最佳选择题\n\nQuestion:\n14. 根据下列部门的主要职责、内设机构和⼈员编制规定，负责提出国家基本药物价格政策建议的部门是（）。\n\nOptions:\nA. 国家医疗保障局\nB. 国家卫⽣健康委员会\nC. 国家发展和改⾰委员会\nD. 国家市场监督管理总局\n\nPrevious answer: B\n\nPrevious explanation:\n国家卫生健康委员会承担国家基本药物制度相关职责，负责提出国家基本药物价格政策建议。\n\nVerifier feedback:\n国家卫生健康委员会的主要职责包括组织制定国家药物政策和国家基本药物制度，但“提出国家基本药物价格政策建议”并非其职责；该项职责属于国家医疗保障局。因此初始答案B不正确，应选A。\n\nRe-evaluate the question using the verifier feedback and provide the corrected final answer.\nDo not ignore the feedback.\nUse exactly these two lines at the end:\n\nAnswer: <letters>\nExplanation: <concise explanation>\n",
+      "final_revised_answer": "A",
+      "final_solver_response": "根据《国家医疗保障局职能配置、内设机构和人员编制规定》，国家医疗保障局负责组织制定药品、医用耗材价格和医疗服务项目、医疗服务设施收费等政策，并负责提出国家基本药物价格政策建议。国家卫生健康委员会主要负责组织制定国家药物政策和国家基本药物制度，但不负责提出国家基本药物价格政策建议。因此正确答案为国家医疗保障局。\n\nAnswer: A\nExplanation: 提出国家基本药物价格政策建议属于国家医疗保障局职责，国家卫生健康委员会负责组织制定国家药物政策和国家基本药物制度，不负责价格政策建议。",
+      "initial_correct": true,
+      "final_correct": false,
+      "outcome": "worsened",
+      "official_analysis": "卫⽣健康主管部门负责组织拟订国民健康政策，拟订卫⽣健康事业发展法律法规草案、政策、规划，制定部门规章和标准并组织实施。协调推进深化医药卫⽣体制改⾰，组织深化公⽴医院综合改⾰，健全现代医院管理制度，提出医疗服务和药品价格政策的建议。组织制定国家药物政策和国家基本药物制度，开展药品使⽤监测、临床综合评价和短缺药品预警，提出国家基本药物价格政策的建议。",
+      "verifier_criticism_factually_justified": "no",
+      "note": "The official analysis explicitly states that the health authority proposes national essential drug price policy suggestions. The verifier's claim that this belongs to the National Healthcare Security Administration is contradicted by the official analysis."
+    }
+  ],
+  "verification_impact": {
+    "initially_correct_changed_to_incorrect": 4,
+    "initially_incorrect_changed_to_correct": 0,
+    "revisions_improved_accuracy": 0,
+    "revisions_worsened_accuracy": 4,
+    "revisions_total": 4,
+    "percentage_revisions_improved": 0.0,
+    "net_accuracy_change_points_95": -4.2105263157894735,
+    "net_accuracy_change_points_92": -4.3478260869565215
+  },
+  "consistency_checks": {
+    "final_differs_initial_without_revise_ids": [],
+    "revise_without_final_change_ids": [],
+    "initial_empty_ids": [
+      21,
+      26,
+      66
+    ],
+    "initial_empty_valid_ids": [],
+    "malformed_status_ids": [],
+    "all_95_ids_once": true,
+    "duplicate_ids": 0
+  },
+  "previous_report_inconsistencies": [
+    "The statement that all 88 ACCEPT decisions were correct is false: 78 were correct and 10 were incorrect."
+  ],
+  "metadata_reference": {
+    "reported_accuracy_95": 0.8210526315789474,
+    "reported_accuracy_92": 0.8478260869565217,
+    "reported_accept_rate": 0.9565217391304348,
+    "reported_revise_rate": 0.043478260869565216,
+    "reported_revision_rate": 0.043478260869565216
+  }
+}

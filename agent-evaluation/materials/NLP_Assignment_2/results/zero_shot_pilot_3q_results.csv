@@ -1,0 +1,4 @@
+﻿question_id,question,ground_truth,raw_response,predicted_answer,is_correct,response_time
+1,27. 根据国家药品监督管理局，公安部，国家卫⽣健康委员会的有关规定，⼜服固体制剂每剂量单位含羟考酮碱不超过5毫克，且不含其他⿇醉药品，精神药品或者药品类易制毒化学品的复⽅制剂列⼊（）。,B,B,B,True,1.1091
+2,112. 患者，男，70岁，因抑郁症长期服⽤舍曲林。新诊断为帕⾦森病，宜选⽤的药物有（）。,BCDE,"A,B,C,D",ABCD,False,0.3821
+3,2215. 可⽤于治疗蛔⾍病、蛲⾍病、钩⾍病和鞭⾍病的⼴谱驱⾍药物是（）。,D,D,D,True,0.6893

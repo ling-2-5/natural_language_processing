@@ -1,0 +1,18 @@
+You are solving a Chinese pharmacist qualification examination question.
+
+For single-choice questions, select one correct option.
+For multiple-choice questions, select all correct options.
+
+Question type: {question_type}
+
+Question:
+{question}
+
+Options:
+{options}
+
+Give a concise explanation, then provide the answer.
+Use exactly these two lines at the end:
+
+Answer: <letters>
+Explanation: <concise explanation>

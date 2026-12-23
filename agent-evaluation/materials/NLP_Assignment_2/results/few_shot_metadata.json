@@ -1,0 +1,21 @@
+{
+  "task": "Task 1 - Chinese Pharmacist Qualification Examination",
+  "method": "Few-shot",
+  "method_key": "few_shot",
+  "timestamp": "2026-11-06T13:45:49",
+  "dataset": "C:\\Users\\22501\\Desktop\\coding\\mds 5110 natural language processiong\\NLP_Assignment_2\\data\\raw\\1.exam.json",
+  "model": "deepseek-chat",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 1024,
+  "evaluation_question_count": 95,
+  "evaluation_start_id": 6,
+  "evaluation_end_id": 100,
+  "demonstration_count": 5,
+  "correct": 76,
+  "accuracy": 0.8,
+  "api_error_count": 0,
+  "empty_response_count": 0,
+  "errors": [],
+  "results_csv": "C:\\Users\\22501\\Desktop\\coding\\mds 5110 natural language processiong\\NLP_Assignment_2\\results\\few_shot_results.csv"
+}

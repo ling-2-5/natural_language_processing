@@ -1,0 +1,31 @@
+You are an independent verifier for a Chinese pharmacist qualification examination question.
+
+Question type: {question_type}
+
+Question:
+{question}
+
+Options:
+{options}
+
+Initial answer: {initial_answer}
+
+Initial explanation:
+{initial_explanation}
+
+Check the initial answer against the question and options:
+1. Are all selected options valid options in the question?
+2. Does the answer follow the single-choice or multiple-choice requirement?
+3. Does the explanation logically support the selected answer?
+4. Are there obvious omissions or contradictions?
+
+Do not invent options or use any external answer key.
+Return exactly a decision and concise feedback in this format:
+
+Decision: ACCEPT
+Feedback: <concise feedback>
+
+or
+
+Decision: REVISE
+Feedback: <concise feedback>

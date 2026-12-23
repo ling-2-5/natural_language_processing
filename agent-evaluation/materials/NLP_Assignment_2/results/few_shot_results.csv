@@ -1,0 +1,271 @@
+﻿question_id,question_type,question,ground_truth,raw_response,predicted_answer,is_correct,response_time
+6,最佳选择题,2. 影响药物制剂稳定性的⾮处⽅因素是（）。,B,B,B,True,1.3149
+7,最佳选择题,9. 关于钠-葡萄糖协同转运蛋⽩-2（SLG-2）抑制剂达格列净作⽤特点和不良反应的说法，错误的是（）。,C,C,C,True,0.6306
+8,配伍选择题,66. 对于治疗严重危及⽣命且尚⽆有效治疗⼿段的疾病的药品，药物临床试验已有数据证实疗效并能预测其临床价值的，可以申请（）。,C,C. 附条件批准程序,C,True,0.5834
+9,配伍选择题,56. 属于⼆肽基肽酶-4（DPP-4）抑制剂的药物是（）。,A,A,A,True,0.9111
+10,综合分析选择题,"题干：雌⼆醇⼜服⼏乎⽆效，临床常⽤雌⼆醇贴⽚。近年来，随着微粒化技术问世，市⾯上亦出现了雌⼆醇⽚。某患者使⽤微粒化雌⼆醇⽚治疗雌激素缺乏综合征，每次2mg，每天服药⼀次，使⽤⼀段时间后，出现肝功能异常，后改⽤雌⼆醇贴⽚（每⽚2.5mg，每⽚可使⽤7⽇），不良反应消失。
+103. 雌⼆醇⽚属于⼩剂量⽚剂，应检查含量均匀度，根据《中国药典》规定，⼩剂量是指每⽚标⽰量⼩于（）。",A,"根据《中国药典》规定，小剂量片剂通常指每片标示量小于 **10mg** 的片剂，这类片剂需要检查含量均匀度。  
+因此正确答案是：
+
+**D. 10mg**",D,False,0.9263
+11,综合分析选择题,"题干：舍曲林的化学结构如下，体内过程符合线性药动学特征，只有极少量（＜0.2%）以原形从尿中排泄，临床上常⽤剂量为50～200mg，每天给药⼀次。肝肾功能正常的某患者服⽤该药后的达峰时间约为5h，其消除半衰期约为24h，⾎浆蛋⽩结合率为98%。
+108. 舍曲林在体内主要代谢产物仍有活性，约为舍曲林的1/20，该主要代谢产物是（）。",D,D. N-去甲基舍曲林,D,True,0.6341
+12,最佳选择题,22. 关于药品标签、说明书管理的说法，错误的是（）。,D,D,D,True,0.7488
+13,配伍选择题,51. 患者，⼥，28岁，已婚未育，因阴道分泌物增多伴瘙痒5天就诊。妇科检查见阴道内⼤量黄绿⾊泡沫样分泌物，有臭味，分泌物镜检见滴⾍。宜选⽤的药物是（）。,B,B. 甲硝唑栓,B,True,0.8945
+14,配伍选择题,62. 药品质量标准中属于药物特性检查的项⽬是（）。,D,D. 结晶性,D,True,0.8326
+15,最佳选择题,1. 为配制有效氯浓度为500mg/L的消毒剂10L，需要次氯酸钠溶液（有效氯浓度为6.0%）和纯化⽔的量分别是（）。,B,"我们需要计算：  
+
+目标浓度 = 500 mg/L，体积 = 10 L  
+所需有效氯总量 = 500 × 10 = 5000 mg = 5 g  
+
+次氯酸钠溶液有效氯浓度为 6.0%，即 6 g/100 mL = 0.06 g/mL  
+
+所需次氯酸钠溶液体积 = 5 g ÷ 0.06 g/mL ≈ 83.33 mL  
+
+所以取约 83 mL 次氯酸钠溶液，加纯化水至 10 L，即加水约 10000 − 83 = 9917 mL。  
+
+对应选项是 A。  
+
+**答案：A**",A,False,1.4837
+16,最佳选择题,21. 亚洲⼈易发⽣某种代谢酶基因突变，导致部分患者使⽤奥美拉唑时，其体内该药物的AUC明显增加，该代谢酶是（）。,C,C. CYP2C19,C,True,0.8231
+17,最佳选择题,39. 可致超敏反应综合征（AHS），推荐⽤药前做HLA-B*5801基因筛查的抗痛风药物是（）。,B,B. 别嘌醇,B,True,0.6936
+18,多项选择题,117. 药物代谢是机体对药物的处置过程，下列关于药物代谢的说法，正确的有（）。,ACE,A、C、E,ACE,True,0.88
+19,最佳选择题,29. 可待因是前药，需经肝药酶转化为吗啡⽽发挥镇痛作⽤，参与转化的肝药酶是（）。,D,D. CYP2D6,D,True,0.7793
+20,最佳选择题,37. 根据医疗器械分类管理规定，下列属于⼆类医疗器械的是（）。,A,C,C,False,0.7414
+21,最佳选择题,14. ⽤烯丙基、环丙基甲基或环丁基甲基对吗啡及其类似物的叔胺部分进⾏修饰后，由阿⽚受体激动剂转为拮抗剂，属于阿⽚受体拮抗剂的是（）。,A,"The question asks which opioid receptor antagonist is obtained by modifying the tertiary amine part of morphine and its analogs with an allyl, cyclopropylmethyl, or cyclobutylmethyl group, converting an opioid receptor agonist into an antagonist.
+
+The classic example is **naloxone** (and naltrexone), where the N-methyl group of morphine is replaced by an allyl or cyclopropylmethyl group, converting the agonist to an antagonist. Among the options (not shown here, but based on the description), the correct answer would be the one that fits this structural modification—typically **naloxone** or **naltrexone**.
+
+Since the options aren’t listed in your message, I’ll infer the intended answer from the description:  
+**Answer: 纳洛酮 (naloxone)** or the option corresponding to it.",,False,1.6402
+22,最佳选择题,8. 异丙托溴铵制剂处⽅如下。处⽅中枸橼酸⽤作（）。 【处⽅】 异丙托溴铵0.374g，⽆⽔⼄醇150g； HFA-134a844.6g，枸橼酸0.04g； 蒸馏⽔5.0g。,E,E. pH调节剂,E,True,0.827
+23,最佳选择题,32. 根据处⽅药与⾮处⽅药分类管理要求，下列销售⾏为错误的是（）。,B,B,B,True,0.505
+24,最佳选择题,34. ⾮索⾮那定为H 受体阻断药，适⽤于减轻季节性过性⿐炎和慢性特发性荨⿇疹引起的症状。下1列关于⾮索⾮那定结构和临床使⽤的说法错误的是（）。,B,B,B,True,0.8081
+25,配伍选择题,63. 表⽰药物在体内波动程度的参数是（）。,A,A,A,True,0.7101
+26,配伍选择题,83. 结构中引⼊甲磺酰基，通过氢键作⽤增⼤了与酶的结合能⼒，使药效增强的药物是（）。,C,"The question asks which drug has a methanesulfonyl group introduced into its structure, increasing binding to the enzyme via hydrogen bonding and enhancing efficacy.  
+
+This description matches **罗格列酮 (rosiglitazone)** — no, wait — actually it fits **塞来昔布 (celecoxib)**? Let’s think carefully.  
+
+A well-known example is **依那普利**? No.  
+
+The methanesulfonyl group (–SO₂CH₃) is present in **罗非昔布 (rofecoxib)**? No, that’s a methylsulfonyl group on a phenyl ring — yes, rofecoxib has a methylsulfonyl group. But the question says “introduced methanesulfonyl group” to increase hydrogen bonding with the enzyme — this is a classic description for **塞来昔布 (celecoxib)**? Celecoxib has a sulfonamide, not methanesulfonyl.  
+
+Actually, in medicinal chemistry, the classic example is **罗格列酮**? No.  
+
+Wait — this is likely about **COX-2 inhibitors**: **罗非昔布 (rofecoxib)** has a methylsulfonyl group that increases selectivity and binding via hydrogen bonds. But the question says “使药效增强” (enhanced potency) — that’s more like **塞来昔布**?  
+
+Let me recall: In NSAIDs, **美洛昔康**? No.  
+
+Actually, the classic example is **依托考昔 (etoricoxib)**? It has a methylsulfonyl group.  
+
+But the question likely refers to **罗非昔布** — in some Chinese pharmacy exam contexts, they describe rofecoxib as having a methylsulfonyl group that forms hydrogen bonds with Arg120 or similar, increasing COX-2 selectivity and potency.  
+
+Given the options aren’t shown, but this is a 配伍选择题 (matching question), the answer is likely **罗非昔布 (rofecoxib)**.  
+
+So the answer is: **罗非昔布**.  
+
+But since options are missing, I’ll answer with the drug name:  
+
+**Answer: 罗非昔布**",A,False,3.7033
+27,综合分析选择题,"题干：头孢呋⾟钠是⼀种半合成⼴谱抗⽣素，在⽔溶液中易降解，化学结构式如下。其药动学特征可⽤⼀室模型描述，半衰期约为1.1h，给药24h内，90%以上药物以原形从尿中排出。对肝肾功能正常的患者，临床上治疗肺炎时，每⽇三次，每次静脉注射剂量为0.5g。
+104. 头孢呋⾟钠的结构属于（）。",E,E. β-内酰胺类,E,True,0.7339
+28,综合分析选择题,"题干：头孢呋⾟钠是⼀种半合成⼴谱抗⽣素，在⽔溶液中易降解，化学结构式如下。其药动学特征可⽤⼀室模型描述，半衰期约为1.1h，给药24h内，90%以上药物以原形从尿中排出。对肝肾功能正常的患者，临床上治疗肺炎时，每⽇三次，每次静脉注射剂量为0.5g。
+105. 某患者的表观分布容积为20L，每次静脉注射0.5g，则多次给药后的平均稳态⾎药浓度是（）。",B,"我们先梳理已知条件：  
+
+- 半衰期 \( t_{1/2} = 1.1\ \text{h} \)  
+- 表观分布容积 \( V_d = 20\ \text{L} \)  
+- 每次剂量 \( D_0 = 0.5\ \text{g} = 500\ \text{mg} \)  
+- 给药间隔 \( \tau = 8\ \text{h} \)（每日三次）  
+- 一室模型，多次给药  
+
+**第一步：求消除速率常数 \(k\)**  
+\[
+k = \frac{0.693}{t_{1/2}} = \frac{0.693}{1.1} \approx 0.63\ \text{h}^{-1}
+\]
+
+**第二步：求平均稳态血药浓度公式**  
+一室模型多次给药平均稳态浓度：
+\[
+C_{ss,avg} = \frac{F \cdot D_0}{V_d \cdot k \cdot \tau}
+\]
+这里静脉注射，生物利用度 \(F=1\)。
+
+**第三步：代入数值**  
+\[
+C_{ss,avg} = \frac{500}{20 \times 0.63 \times 8}
+\]
+先算分母：  
+\(20 \times 0.63 = 12.6\)  
+\(12.6 \times 8 = 100.8\)  
+
+\[
+C_{ss,avg} = \frac{500}{100.8} \approx 4.96\ \text{mg/L}
+\]
+
+与选项对照，B 选项是 4.96 mg/L。
+
+**答案：B**  
+
+所以最终选择：  
+\[
+\boxed{B}
+\]",,False,2.1779
+29,多项选择题,116. 关于药物临床试验的说法，正确的有（）。,ACD,"A, C, D",ACD,True,0.9923
+30,配伍选择题,80. 常⽤磷脂作为载体材料的是（）。,E,E. 脂质体,E,True,0.6904
+31,最佳选择题,33. 根据《药品管理法》，对未取得药品⽣产许可证⽣产、销售药品的情形，药品监督管理部门对其责令关闭，没收违法⽣产，销售的药品和违法所得，并处罚款。药品监督管理部门作出的该⾏为属于（）。,C,C. ⾏政处罚,C,True,0.6745
+32,配伍选择题,92. 抑制尿酸⽣成的抗痛风药物是（）。,E,E,E,True,0.4163
+33,配伍选择题,64. 属于⾃由基清除剂，⽤于治疗缺⾎性脑⾎管病的药物是（）。,C,C. 依达拉奉,C,True,0.9014
+34,配伍选择题,1221248. 氧氟沙星左旋体的抗菌活性是右旋体的9.3倍，产⽣该现象的原因是（）。,C,C. 构型异构,C,True,0.7979
+35,最佳选择题,30. 患者，⼥，58岁，⾼⾎压病史3年，服⽤氨氯地平控制⾎压。近1⽉来间断上腹痛，伴反酸，诊断为胃溃疡，Hp（＋），给予雷贝拉唑、克拉霉素、阿莫西林、枸橼酸铋钾进⾏Hp根除治疗。服药后患者⾃述⾆苔发⿊，⼜中有氨味，可能引起这种现象的药物是（）。,C,C. 枸橼酸铋钾,C,True,0.805
+36,配伍选择题,47. 根据《中共中央国务院关于深化医疗保障制度改⾰的意见》，⼒争到2030年全⾯建成多层次医疗保障制度体系，多层次医疗保障制度体系中发挥托底作⽤的是（）。,C,C. 医疗救助,C,True,1.0064
+37,最佳选择题,32. 妊娠5个⽉后⽤药，可导致⽇后婴⼉⽛齿黄染、⽛釉质、发育不全的药物是（）。,D,D. 四环素,D,True,0.8571
+38,配伍选择题,94. 既有黏痰溶解作⽤，还有解救对⼄酰氨基酚中毒作⽤的药物是（）。,A,A,A,True,0.9131
+39,综合分析选择题,"题干：甲是药品上市许可持有⼈，依法持有甲钴胺⽚等药品品种； ⼄是药品⽣产企业，⽣产范围：⽚剂、胶囊剂； 丙是药品⽣产企业，⽣产范围：胶囊剂、颗粒剂； 丁是全国性药品批发企业，经营范围：⿇醉药品、中成药、中药饮⽚、化学药、⽣物制品，具备药品现代物流条件； 戊是县级区域性药品批发企业，经营范围：中成药、化学药； ⼰是药品零售连锁企业所属门店，经营类别：处⽅药、甲类⾮处⽅药、⼄类⾮处⽅药，经营范围：第⼆类精神药品、中成药、中药饮⽚、化学药。
+96. 药品监督管理部门检查发现⼰从个⼈处购进药品并销售，情节较轻，应当依法依规做出的处罚是（）。",A,A,A,True,1.0106
+40,多项选择题,111. 据执业药师注册管理的相关规定，取得执业药师职业资格证书并经注册后⽅可执业，下列属于执业单位的有（）。,ACD,"根据《执业药师注册管理暂行办法》及相关规定，执业药师注册的执业单位包括药品生产、经营、使用单位。  
+- A. 药品连锁企业总部属于药品经营单位，可以注册。  
+- B. 药品检验机构属于药品监督管理技术机构，不属于执业药师注册的执业单位范围。  
+- C. 药品批发企业属于药品经营单位，可以注册。  
+- D. 医疗机构属于药品使用单位，可以注册。  
+
+因此正确选项是 **A、C、D**。
+
+**答案：ACD**",,False,1.3738
+41,配伍选择题,82. 属于时间依赖型抗菌药物，抗菌谱窄，仅对需氧⾰兰阴性菌有效的药物是（）。,B,B,B,True,0.5636
+42,最佳选择题,28. 根据《关于做好当前药品价格管理⼯作的意见》，关于药品价格政策的说法，错误的是（）。,C,C,C,True,0.8326
+43,最佳选择题,12. 患者，⼥，27岁，孕34周。诊断为轻度便秘，宜选⽤的药物是（）。,B,B. 乳果糖,B,True,0.9368
+44,配伍选择题,84. 中毒解救需灌肠时，宜选⽤的灌肠液是（）。,E,"对于中毒解救时的灌肠，常用的是**高锰酸钾溶液（1:5000～1:10000）**，它可以氧化分解毒物。  
+因此正确答案是：**D**。",D,False,0.7218
+45,最佳选择题,13. 两药同时使⽤时，⼀个药物可通过诱导体内⽣化反应⽽使另⼀个药物的药效降低。下列药物同时使⽤时，会发⽣这种相互作⽤的是（）。,E,E. 抗癫痫药苯巴比妥与避孕药,E,True,1.113
+46,配伍选择题,45. 因肾上腺⽪质激素的分泌具有晨⾼昼低的特点，故使⽤维持剂量的肾上腺⽪质激素类药物时，推荐的服药时间是（）。,B,B. 清晨,B,True,0.6338
+47,配伍选择题,42. 根据《药品经营质量管理规范》，测量范围在－25℃～0℃之间的温湿度监测系统，测量设备的温度最⼤允许误差为（）。,D,"根据《药品经营质量管理规范》附录《温湿度自动监测》的要求，测量范围在－25℃～0℃之间的温湿度监测系统，测量设备的温度最大允许误差为 **±0.5℃**。
+
+因此，正确答案是 **B**。",B,False,1.1749
+48,多项选择题,120. 审⽅时要关注中西药联⽤的情况，下列药品中含有西药成分的有（）。,ABE,"B, E",BE,False,0.9565
+49,配伍选择题,85. 根据《国家药品监督管理局职能配置、内设机构和⼈员编制规定》及其有关规定，负责执业药师管理信息系统的建设、管理和维护的是（）。,B,B,B,True,0.883
+50,综合分析选择题,"题干：为规范药品零售环节经营⾏为，某地药品监督管理部门对辖区内药品零售企业开展监督检查。检查发现： （1）甲药品零售企业涉嫌从⾮法渠道购进药品，部分批号的阿卡波糖⽚不能提供购进发票，且经追测码查询，供货单位系某医疗机构：涉嫌违规经营⽶⾮司酮⽚。 （2）⼄药品零售企业屡次绕开计算机系统销售过期的盐酸⼆甲双胍缓释⽚、⼆甲双胍格列本脲胶囊等药品：计算机系统中有多条超数量销售含⿇黄碱类复⽅制剂的销售记录，其中最多⼀次销售了50盒，企业留存了本次销售的处⽅。
+109. 针对⼄违规销售含⿇黄碱类复⽅制剂的⾏为，下列检查结论错误的是（）。",D,D,D,True,1.1036
+51,综合分析选择题,"题干：为规范药品零售环节经营⾏为，某地药品监督管理部门对辖区内药品零售企业开展监督检查。检查发现： （1）甲药品零售企业涉嫌从⾮法渠道购进药品，部分批号的阿卡波糖⽚不能提供购进发票，且经追测码查询，供货单位系某医疗机构：涉嫌违规经营⽶⾮司酮⽚。 （2）⼄药品零售企业屡次绕开计算机系统销售过期的盐酸⼆甲双胍缓释⽚、⼆甲双胍格列本脲胶囊等药品：计算机系统中有多条超数量销售含⿇黄碱类复⽅制剂的销售记录，其中最多⼀次销售了50盒，企业留存了本次销售的处⽅。
+107. 甲违规经营的⽶⾮司酮⽚，其药品种类是（）。",B,B. 具有终⽌妊娠作⽤的药品,B,True,0.9896
+52,配伍选择题,59. 根据《中药品种保护条例》，对特定疾病有特殊疗效的中药属于（）。,C,C. ⼀级保护品种,C,True,1.3985
+53,配伍选择题,66. 使⾎药浓度-时间曲线上出现双峰现象的原因通常是（）。,E,E. 肠-肝循环,E,True,0.7237
+54,配伍选择题,57. 根据《药品经营质量管理规范》及其有关附录⽂件，属于保温箱特有的验证项⽬是（）。,C,D. 极端温度保温性能验证,D,False,0.5673
+55,配伍选择题,95. 在药品处⽅中，常作为⽔不溶性包⾐材料的是（）。,C,C,C,True,0.5661
+56,最佳选择题,7. 关于环磷酰胺（化学结构如下）结构特点和应⽤的说法，错误的是（）。,B,B,B,True,1.2328
+57,最佳选择题,25. 下列符合化妆品管理要求的是（）。,C,C,C,True,0.5888
+58,最佳选择题,4. 抗哮喘药沙丁胺醇的化学结构式如下，其化学⾻架属于（）。,E,B. 芳氧丙醇胺类,B,False,0.9679
+59,配伍选择题,58. 头孢曲松钠与乳酸钠林格注射液直接混合，可导致（）。,C,C. 微浑浊或沉淀,C,True,0.8423
+60,配伍选择题,65. 属于⼄酰胆碱酯酶抑制剂，⽤于改善脑功能及抗记忆障碍的药物是（）。,D,D. 多奈哌齐,D,True,0.7685
+61,最佳选择题,18. 某患者上呼吸道感染，⽤氨苄西林治疗⼀周，未见明显好转，后改⽤舒他西林，症状得到改善。关于舒他西林结构和临床使⽤的说法，错误的是（）。,D,D. 抗菌效果优于氨苄西林，原因是它在体内⽣成的两种药物都有较强的抗菌活性,D,True,0.748
+62,最佳选择题,14. 属于长效β 肾上腺素受体激动剂，可⽤于哮喘长期维持治疗的药物是（）。2,E,E. 福莫特罗,E,True,1.0031
+63,配伍选择题,48. ⽤于治疗⼲眼症的药物是（）。,A,A,A,True,0.6272
+64,最佳选择题,33. 患者，⼥，28岁，因痤疮就诊，给予异维A酸胶囊。关于该患者⽤药教育的说法，错误的是（）。,B,"正确答案是 **B**。
+
+解析：  
+异维A酸胶囊用于治疗重度痤疮，用药教育中需注意：  
+- **A 正确**：异维A酸有明确致畸性，治疗期间及停药后3个月内需严格避孕。  
+- **B 错误**：治疗期间出现皮肤黏膜干燥是常见且可预期的不良反应，通常不需要因此减量或停药，而应加强保湿和对症处理。  
+- **C 正确**：不良反应常见，但多数停药后可恢复。  
+- **D 正确**：治疗最初2个月可能引起肝酶异常，必要时监测肝功能。  
+- **E 正确**：部分患者在用药2～4周时可能出现一过性皮疹加重现象。  
+
+因此，错误的说法是 **B**。",,False,1.5434
+65,配伍选择题,61. 属于维⽣素K拮抗剂的抗凝⾎药物是（）。,C,C. 华法林,C,True,0.681
+66,配伍选择题,81. 在体外⽆活性，需要在体内⽔解开环发挥活性的药物是（）。,D,"The question asks for a drug that is inactive in vitro and requires hydrolysis in vivo to open the ring and become active. This description matches **carbamazepine**? No — carbamazepine is active itself.  
+
+The classic example is **环磷酰胺 (cyclophosphamide)** — it is a prodrug activated by hepatic cytochrome P450, not by hydrolysis.  
+
+Another classic: **依那普利 (enalapril)** — it is a prodrug that undergoes hydrolysis in vivo to form the active enalaprilat. But it’s not “开环” (ring-opening).  
+
+The phrase “水解开环” (hydrolysis and ring-opening) strongly points to **奥美拉唑 (omeprazole)**? No — omeprazole is acid-activated by rearrangement, not hydrolysis.  
+
+Actually, the best match is **卡托普利**? No, captopril is active itself.  
+
+The drug that is inactive in vitro and requires hydrolysis to open the ring in vivo is **依那普利**? Enalapril is a prodrug hydrolyzed to enalaprilat, but no ring opening.  
+
+Wait — “水解开环” is characteristic of **β-内酰胺类**? No, those are already active.  
+
+The classic exam example: **环磷酰胺** is inactive in vitro, activated in vivo by hydrolysis? Actually cyclophosphamide is activated by P450 oxidation, not hydrolysis.  
+
+Another: **塞替派 (thiotepa)**? No.  
+
+The correct classic answer in Chinese pharmacy exams for “在体外无活性，需在体内水解开环发挥活性” is **环磷酰胺**? Let me check: Cyclophosphamide is a prodrug activated by liver enzymes (P450), not hydrolysis.  
+
+Actually, the drug that requires hydrolysis to open the ring is **卡莫司汀**? No.  
+
+Let me think: “水解开环” — ring-opening by hydrolysis — this is the activation mechanism of **环磷酰胺**? No.  
+
+The drug **异环磷酰胺**? Same as cyclophosphamide.  
+
+Wait — **阿糖胞苷**? No.  
+
+The classic example is **环磷酰胺** in some textbooks described as “在体外无活性，进入体内经肝微粒体酶代谢，生成醛磷酰胺，再水解开环生成磷酰胺氮芥而发挥作用” — yes! That’s it. Cyclophosphamide → 4-hydroxycyclophosphamide → aldophosphamide → phosphoramide mustard (ring-opened active form). So the answer is **环磷酰胺**.
+
+Since no options are provided in the question, I’ll answer with the drug name.
+
+**Answer: 环磷酰胺**",,False,4.6598
+67,综合分析选择题,"题干：患者，男，58岁，有⾼⾎压、冠⼼病、⾼脂⾎症、便秘、⾻关节炎和胃溃疡病史，2年前接受冠脉⽀架植⼊术。近⽇，患者先后在⼼内科、消化科、⾻科就诊，开具药品如下：
+98. 关于该患者药物治疗⽅案的说法，错误的是（）。",A,A,A,True,0.635
+68,综合分析选择题,"题干：甲是药品零售连锁企业所属门店，经营类别：处⽅药、甲类⾮处⽅药、⼄类⾮处⽅药，经营范围：第⼆类精神药品、⽣物制品、化学药、中成药、中药饮⽚。 ⼄是药品零售企业，经营类别：处⽅药、甲类⾮处⽅药、⼄类⾮处⽅药，经营范围：⽣物制品、化学药、中成药。 丙是药品零售企业，经营类别：⼄类⾮处⽅药，经营范围：⽣物制品、化学药、中成药。
+104. 根据处⽅药与⾮处⽅药分类管理规定，结合题⽬提供的信息，下列做法正确的是（）。",A,A,A,True,0.9732
+69,配伍选择题,99. 可被肝药酶CYP2C9和CYP3A4代谢，代谢产物仍具降压活性的ARB类药物是（）。,D,D. 氯沙坦,D,True,0.8337
+70,配伍选择题,87. 作⽤于⼆肽基肽酶4（DPP-4），为嘧啶⼆酮衍⽣物，适⽤于治疗2型糖尿病的药物是（）。,A,A,A,True,0.7906
+71,配伍选择题,52. 属于⿇醉药品的是（）。,C,D. 氯胺酮,D,False,0.971
+72,最佳选择题,20. 关于⽹络销售药品管理的说法，错误的是（）。,D,D,D,True,0.9949
+73,最佳选择题,28. 不属于阿昔洛韦适应证的是（）。,E,E. ⼄型流感,E,True,1.2574
+74,配伍选择题,67. 根据《处⽅管理办法》，为门诊⼀般患者开具头孢克洛缓释⽚，每张处⽅（）。,B,B. 不得超过7日常用量,B,True,1.0349
+75,配伍选择题,72. 深静脉⾎栓的溶栓治疗，宜选⽤的药物是（）。,C,C,C,True,0.9777
+76,多项选择题,113. 关于胃⾷管反流病患者应⽤含铝抗酸药⽤药教育的说法，正确的有（）。,ACE,"A. 长期服用可能会引起低磷血症  
+C. 可快速缓解症状，对溃疡愈合几乎无作用  
+E. 与其他药物合用，通常要间隔2小时  
+
+**Correct answer: A, C, E**",ACE,True,1.003
+77,配伍选择题,84. 根据《国家药品监督管理局职能配置、内设机构和⼈员编制规定》及其有关规定，负责组织开展执业药师考前培训、继续教育的是（）。,A,A,A,True,0.8705
+78,最佳选择题,95520. 原形⽆效，需经代谢后产⽣活性的药物是（）。,C,C. 氯吡格雷,C,True,0.6403
+79,配伍选择题,50. 患者，男，35岁，近⽇出现⾜趾间⽪肤瘙痒、⽔泡样⽪疹，宜选⽤的药物是（）。,A,A. 酮康唑乳膏,A,True,0.7806
+80,多项选择题,2118. 患者，⼥，65岁。诊断为⾻质疏松症，给予鲑降钙素注射液治疗，⽤药期间需注意的事项有（）。,BCE,"对于鲑降钙素注射液治疗骨质疏松症，用药期间需注意：
+
+- **A. 应当注意有无皮下和牙龈出血**：降钙素可能影响血小板功能，需观察出血倾向，正确。  
+- **B. 必须补充足量的钙剂和维生素D**：降钙素抑制骨吸收，需保证钙和维生素D摄入，正确。  
+- **C. 对蛋白质过敏者，使用前需做皮肤敏感试验**：鲑降钙素为多肽蛋白，可能过敏，需皮试，正确。  
+- **D. 可能出现低血糖反应**：降钙素可导致血糖降低，需注意，正确。  
+- **E. 常出现面部潮红的不良反应**：常见不良反应包括面部潮红、恶心等，正确。  
+
+因此所有选项均正确。
+
+**答案：ABCDE**",,False,2.0972
+81,最佳选择题,36. 可⼲扰转录过程和阻⽌RNA合成的抗肿瘤药物是（）。,D,C. 丝裂霉素,C,False,0.9938
+82,最佳选择题,40. 兼有抑菌作⽤的⿐⽤减充⾎剂是（）。,A,A,A,True,0.8533
+83,配伍选择题,56. 哺乳期妇⼥使⽤，可致男婴乳房增⼤的药物是（）。,A,A,A,True,0.6539
+84,配伍选择题,76. 氨氯地平的妊娠毒性分级是（）。,C,C级,C,True,0.6408
+85,最佳选择题,21. 关于疫苗流通管理的说法，错误的是（）。,B,B,B,True,0.7972
+86,综合分析选择题,"题干：秦某是⼀所中医药⼤学中医学专业硕⼠毕业⽣，已获得硕⼠学位，在校期间学过中药材知识和栽培技术，具有中药材辨识能⼒。临近毕业时，准备参加执业药师职业资格考试，但因专业⼯作年限不符合报名条件，未能参加考试。 秦某的⽼家在边远⼭区，交通不便，为解决家乡群众看病难题，毕业后主动返乡当村医。平时除给乡邻治病之外，还在⾃家地⾥种植地产中药材。
+95. 根据《中医药法》，关于秦某种植地产中药材的说法，正确的是（）。",C,C,C,True,0.9083
+87,最佳选择题,30. 关于⽣物等效性研究的实施与样品采集的说法，正确的是（）。,C,E,E,False,0.625
+88,综合分析选择题,"题干：患者，男，53岁，季节性过敏性⿐炎病史5年，3天前，受凉后出现流涕、⿐塞、咳嗽，咳痰，低热，头痛，⽆胸闷、⽓短等其他不适，已在医院发热门诊完成了⿐拭⼦检查，排除了甲型流感和⼄型流感，诊断为普通感冒。
+107. 为缓解该患者的感冒症状，不宜选⽤的药物是（）。",B,B. 神经氨酸酶抑制剂,B,True,0.9269
+89,多项选择题,119. 属于碳青霉烯类的抗菌药物有（）。,ACDE,"The question asks which of the listed antibiotics belong to the carbapenem class.
+
+- **A. 亚胺培南 (Imipenem)** – carbapenem ✅  
+- **B. 氨曲南 (Aztreonam)** – monobactam ❌  
+- **C. 美罗培南 (Meropenem)** – carbapenem ✅  
+- **D. 厄他培南 (Ertapenem)** – carbapenem ✅  
+- **E. 比阿培南 (Biapenem)** – carbapenem ✅  
+
+Correct options: **A, C, D, E**
+
+**Answer: ACDE**",ACDE,True,1.1374
+90,配伍选择题,52. 若⽆禁忌证，治疗2型糖尿病⾸选的⼜服降糖药物（）。,D,D. ⼆甲双胍,D,True,0.5472
+91,综合分析选择题,"题干：患者，男，69岁，BMI 27.8kg/m ，既往有⾻性关节炎病史。近期爬⼭后，再次出现膝关节疼痛，患者热敷后疼痛未缓解，前来咨询如何选⽤“⽌痛药”。
+103. 如服⽤所选⽌痛药，需关注的不良反应是（）。",B,"根据题干信息，患者为69岁男性，有骨性关节炎病史，近期膝关节疼痛，热敷无效，来咨询“止痛药”。对于骨性关节炎的疼痛，常用非甾体抗炎药（NSAIDs）。NSAIDs常见的不良反应包括胃肠道反应、肾损害等，尤其老年患者需关注肾损害风险。选项B“肾损害”是NSAIDs典型的不良反应。其他选项如便秘（阿片类）、口干（抗胆碱药）、共济失调（某些镇静药）、剥脱性皮炎（罕见严重皮肤反应）不是NSAIDs最常见需关注的不良反应。
+
+因此正确答案是：**B. 肾损害**。",B,True,1.6657
+92,配伍选择题,88. 属于胰岛素增敏剂，具有噻唑烷⼆酮结构，通于治疗2型糖尿病的药物（）。,B,B. 罗格列酮,B,True,0.7336
+93,配伍选择题,56. 根据《药品经营质量管理规范》及其有关附录⽂件，属于温湿度⾃动监测系统特有的验证项⽬是（）。,A,A,A,True,0.7779
+94,配伍选择题,54. 长期应⽤⼴谱抗⽣素造成⼆重感染的不良反应属于（）。,E,E. 继发反应,E,True,0.9479
+95,配伍选择题,74. 属于酪氨酸激酶抑制剂的抗肿瘤药物是（）。,C,C,C,True,0.5485
+96,配伍选择题,89. 患者，⼥，65岁。诊断为社区获得性肺炎，伴肾功能不全，肌酐清除率25mL/min，宜选⽤的⽆需根据肾功能调整剂量的抗菌药物是（）。,A,A,A,True,1.0184
+97,配伍选择题,50. ⽤于验光配镜屈光度检查前散瞳的药物是（）。,B,B,B,True,0.9052
+98,最佳选择题,14. 根据下列部门的主要职责、内设机构和⼈员编制规定，负责提出国家基本药物价格政策建议的部门是（）。,B,A. 国家医疗保障局,A,False,1.1244
+99,配伍选择题,72. 多数脂溶性⼩分⼦类药物的吸收机制是（）。,B,B,B,True,1.0442
+100,配伍选择题,48. 患者，男，54岁，因痛风服⽤⾮布司他，为增强降尿酸效果，可同时使⽤的药物是（）。,E,E. 碳酸氢钠,E,True,0.6361
